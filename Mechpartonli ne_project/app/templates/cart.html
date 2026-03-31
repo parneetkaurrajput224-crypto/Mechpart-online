@@ -1,0 +1,75 @@
+{% load static %}
+<nav class="navbar">
+    <div class="logo">Mech<span>Part</span> Online</div>
+    <ul class="nav-links">
+        <li><a href="">Home</a></li>
+        <li><a href="/login/">Login</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">My Cart</a></li>
+        <li><a href="/about/">About</a></li>
+        
+</ul>
+</nav>
+<link rel="stylesheet" a href="{%static 'css/style.css'%}">
+<section class="shopping-cart-page">
+    <div class="cart-overlay">
+        <h1 class="main-heading">Your Shopping Cart</h1>
+        <p class="sub-heading">Check your selected mechanical parts beforee checkout.</p>
+
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Part Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="{% static 'images/engine-piston.jpg' %}" class="product-img"></td>
+                    <td>Engine Piston</td>
+                    <td>₹2500</td>
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <input type="text" value="1">
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹2500</td>
+                    <td><button class="remove-btn">Remove</button></td>
+                </tr>
+                <tr>
+                    <td><img src="{% static 'images/brake pads kit.jpg' %}" class="product-img"></td>
+                    <td>Brake Pads</td>
+                    <td>₹850</td>
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <input type="text" value="2">
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹1700</td>
+                    <td><button class="remove-btn">Remove</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="cart-footer">
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <p>Total Items: 3</p>
+                <p>Total Amount: ₹4200</p>
+            </div>
+            <div class="action-btns">
+                <button class="proceed-btn">Proceed to Checkout</button>
+                <a href="/products/" class="continue-link">Continue Shopping</a>
+            </div>
+        </div>
+    </div>
+</section>

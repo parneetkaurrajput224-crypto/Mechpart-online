@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+
+{% block title %}Checkout - Mech Part Online{% endblock %}
+
+{% block content %}
+<div class="checkout-wrapper">
+    <h1>Finalize Your Order</h1>
+    <p>Please provide your shipping and payment details below.</p>
+
+    <div class="checkout-container">
+        <div class="shipping-details">
+            <h3>Shipping Information</h3>
+            <form action="/place-order" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="full_name">Full Name</label>
+                        <input type="text" id="full_name" name="full_name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="98765-43210" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Shipping Address</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Street Name, House No." required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="Ludhiana" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zip">Zip Code</label>
+                        <input type="text" id="zip" name="zip" placeholder="141001" required>
+                    </div>
+                </div>
+
+                <h3>Payment Method</h3>
+                <div class="payment-options">
+                    <label>
+                        <input type="radio" name="payment" value="cod" checked> Cash on Delivery (COD)
+                    </label>
+                    <br>
+                    <label>
+                        <input type="radio" name="payment" value="online"> Online Payment (UPI/Card)
+                    </label>
+                </div>
+
+                <button type="submit" class="place-order-btn">Confirm Order</button>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+                <span>Total Items:</span>
+                <span>3 Items</span>
+            </div>
+            <div class="summary-line">
+                <span>Shipping Charges:</span>
+                <span>Free</span>
+            </div>
+            <hr>
+            <div class="summary-line total">
+                <span>Grand Total:</span>
+                <span>₹4,200</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

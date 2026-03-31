@@ -1,0 +1,12 @@
+{% load static %}
+<link rel="stylesheet" href="{%static 'css/style.css'%}">
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Select Payment Method:</label><br>
+
+    <input type="radio" name="payment_method" value="online" required> Online Payment<br>
+    <input type="radio" name="payment_method" value="cod"> Cash on Delivery<br><br>
+
+    <button type="submit">Confirm Order</button>
+</form>

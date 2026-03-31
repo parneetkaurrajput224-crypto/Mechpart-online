@@ -1,0 +1,67 @@
+{%load static%}
+<nav class="navbar">
+    <div class="logo">Mech<span>Part</span> Online</div>
+    <ul class="nav-links">
+        <li><a href="">Home</a></li>
+        <li><a href="/login/">Login</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">My Cart</a></li>
+        <li><a href="/about/">About</a></li>
+</ul>
+</nav>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<section class="dashboard-section">
+    <div class="dashboard-hero">
+        <h1>Welcome to Dashboard</h1>
+        <p>Manage your account and orders</p>
+    </div>
+
+    <div class="status-container">
+        <div class="status-card">
+            <h3>Cart Items</h3>
+            <span class="status-value">02</span>
+            <a href="/cart/" class="status-link">Go to Cart</a>
+        </div>
+        <div class="status-card">
+            <h3>Account Status</h3>
+            <span class="status-value active-status">Active</span>
+            <a href="#" class="status-link">Edit Profile</a>
+        </div>
+        <div class="status-card">
+            <h3>Order History</h3>
+            <a href="#" class="view-history">View History</a>
+        </div>
+        <div class="status-card empty-card">
+            <span class="history-icon">📜 View History</span>
+        </div>
+    </div>
+
+    <div class="orders-table-container">
+        <h2 class="table-title">Recent Orders</h2>
+        <table class="orders-table">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#MECH-1021</td>
+                    <td>Mar 15, 2026</td>
+                    <td><span class="badge shipped">Shipped</span></td>
+                    <td>₹2,500</td>
+                </tr>
+                <tr>
+                    <td>#MECH-0985</td>
+                    <td>Feb 28, 2026</td>
+                    <td><span class="badge delivered">Delivered</span></td>
+                    <td>₹850</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>

@@ -1,0 +1,33 @@
+{% load static %}
+<link rel="stylesheet" a href="{%static 'css/style.css'%}">
+    <title>Login - Mech Part Online</title>
+<div class="login-wrapper">
+    <div class="login-box"> 
+        <div class="login-header">
+            <h2>Welcome Back</h2>
+            <p>Please enter your details to login.</p>
+        </div>
+
+        <form method="POST">
+            {% csrf_token %}
+            <div class="input-group">
+                <label for="username">Username or Email</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit" class="login-submit-btn">Login Now</button>
+        </form>
+        <br>
+
+        <div class="login-footer">
+            <p>Don't have an account? <a href="/register/">Register Here</a></p>
+        </div>
+    </div>
+</div>
+
+

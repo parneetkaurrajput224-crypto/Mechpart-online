@@ -1,0 +1,33 @@
+{% load static %}
+<link rel="stylesheet" a href="{%static 'css/style.css'%}">
+<div class="register-wrapper">
+    <div class="register-box">
+        <div class="register-header">
+            <h2>Create Account</h2>
+            <p>Join Mech Part Online to start shopping for genuine parts.</p>
+        </div>
+
+        <form method="POST">
+            {%csrf_token%}
+            <div class="input-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Minimum 8 characters" required>
+            </div>
+
+    
+
+            <button type="submit" class="register-submit-btn">Create My Account</button>
+        </form>
+
+        <div class="register-footer"><br>
+            <p>Already have an account? <a href="/login/">Login Now</a></p>
+        </div>
+    </div>
+</div>

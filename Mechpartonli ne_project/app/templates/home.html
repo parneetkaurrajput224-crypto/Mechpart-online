@@ -1,0 +1,64 @@
+{% load static %}
+<link rel="stylesheet"  href="{% static 'css/style.css' %}">
+<nav class="navbar">
+    <div class="logo">
+        <img src="https://img.freepik.com/free-vector/mechanical-engineering-logo-design_23-2150045645.jpg"
+        class="logo-icon" >
+        <span>Mech Part Online</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/login/">Login<span class="login-arrow">&#10142;</span></a></li>
+        <li><a href="/register/">Register<span class="register-arrow">&#10142;</span></a></li>
+        <li><a href="/about/">About<span class="about-arrow">&#10142;</span></a></li>
+        <li><a href="/payment/">Payment<span class="about-arrow">&#10142;</span></a></li>
+
+</ul>
+</nav>
+
+    <header class="home-hero">
+        <div class="hero-content">
+            <h1>Welcome to <span class="brand-name">Mech Part Online</span></h1>
+            <p>Your one-stop shop for genuine engine, brake, and gear parts</p>
+            <a href="/dashboard/" class="shop-btn">Shop Now</a>
+        </div>
+    </header>
+
+{% block content %}
+<main class="page-content">
+<section class="popular-categories">
+    <h2 class="section-title">Popular Categories</h2>
+    <div class="category-grid">
+        
+        <div class="category-card">
+            <div class="card-img">
+                <img src="{% static 'images/engine.webp' %}" alt="Engine">
+            </div>
+            <h3>Engine Parts</h3>
+        </div>
+
+        <div class="category-card">
+            <div class="card-img">
+                <img src="{% static 'images/brake part.jpg' %}" alt="Brake">
+            </div>
+            <h3>Brake Parts</h3>
+        </div>
+
+        <div class="category-card">
+            <div class="card-img">
+                <img src="{% static 'images/gear part.jpg' %}" alt="Gear">
+            </div>
+            <h3>Gear Parts</h3>
+        </div>
+
+        <div class="category-card">
+            <div class="card-img">
+                <img src="{% static 'images/tyer.webp' %}" alt="Tyre">
+            </div>
+            <h3>Tyre Parts</h3>
+        </div>
+
+    </div>
+</section>
+{% endblock %}
+

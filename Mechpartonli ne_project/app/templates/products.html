@@ -1,0 +1,67 @@
+{% load static %}
+<nav class="navbar">
+    <div class="logo">Mech<span>Part</span> Online</div>
+    <ul class="nav-links">
+        <li><a href="">Home</a></li>
+        <li><a href="/login/">Login</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">My Cart</a></li>
+        <li><a href="/about/">About</a></li>
+        
+</ul>
+</nav>
+<link rel="stylesheet" a href="{%static 'css/style.css'%}">
+
+{% block content %}
+<section class="products-section">
+    <h2 class="section-title">Mechanical Parts for Your Vehicle</h2>
+    <p class="section-subtitle">Browse our selection of high-quality engine, brake and transmission parts</p>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-img">
+                <img src="{% static 'images/engine oil.cms' %}" alt="Engine Oil Filter">
+            </div>
+            <div class="product-info">
+                <h3>Engine Oil Filter</h3>
+                <p class="price">₹350</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="{% static 'images/brake pads kit.jpg' %}" alt="Brake Pads">
+            </div>
+            <div class="product-info">
+                <h3>Brake Pads Kit</h3>
+                <p class="price">₹1,200</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="{% static 'images/Spark plug Set.jpg' %}" alt="Spark Plug">
+            </div>
+            <div class="product-info">
+                <h3>Spark Plug Set</h3>
+                <p class="price">₹600</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img">
+                <img src="{% static 'images/Clutch Assambly.jpg' %}" alt="Clutch">
+            </div>
+            <div class="product-info">
+                <h3>Clutch Assembly</h3>
+                <p class="price">₹3,200</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %} Parts Details - Mechpart Online{% endblock %}
+
+{% block content %}
+<div class="detail-container">
+    <div class="detail-image-section">
+        <div class="main-img-box">
+            <span class="placeholder-icon">⚙️</span> 
+            </div>
+    </div>
+
+    <div class="detail-info-section">
+        <h1 class="product-name">Heavy Duty Engine Piston</h1>
+        <p class="product-category">Category: <span>Engine Parts</span></p>
+        <hr>
+        <p class="product-price">Price: <span>₹2,500.00</span></p>
+        
+        <div class="product-description">
+            <h3>Description:</h3>
+            <p>Crafted from high-grade steel, this piston is ideal for heavy-duty engines. It offers exceptional durability and is designed to withstand extreme temperatures."</p>
+        </div>
+
+        <div class="product-specifications">
+            <ul>
+                <li><strong>Material:</strong> Aluminum Alloy / Steel</li>
+                <li><strong>Weight:</strong> 1.5 KG</li>
+                <li><strong>Warranty:</strong> 1 Year</li>
+                <li><strong>Availability:</strong> <span class="stock">In Stock</span></li>
+            </ul>
+        </div>
+
+        <div class="action-buttons">
+            <button class="buy-now">Buy Now</button>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

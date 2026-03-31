@@ -1,0 +1,55 @@
+{% load static %}
+    <title>Mech Part Online | {% block title %} {% endblock %}</title>
+    <link rel="stylesheet "href="{% static 'css/style.css'%}">
+    </head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">Mech<span>Part</span> Online</div>
+    <ul class="nav-links">
+        <li><a href="">Home</a></li>
+        <li><a href="/login/">Login</a></li>
+        <li><a href="/dashboard/">Dashboard</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/cart/">My Cart</a></li>
+        <li><a href="/about/">About</a></li>
+        
+</ul>
+</nav>
+
+    <hr>
+      <main>
+        {% block content %}
+        {% endblock %}
+      </main>
+    <hr>
+
+    <main class="content-wrapper">
+      
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Mech Part Online</h3>
+                <p>Providing high-quality mechanical parts since 2026.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/extra/about.html">Our Story</a></li>
+                    <li><a href="/extra/contact.html">Support</a></li>
+                    <li><a href="/products/products.html">All Parts</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>Ludhiana, Punjab, India</p>
+                <p>Email: info@mechpart.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mech Part Online Shop | All Rights Reserved</p>
+        </div>
+    </footer>
+

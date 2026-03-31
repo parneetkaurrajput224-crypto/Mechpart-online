@@ -1,0 +1,23 @@
+{% load static %}
+<link rel="stylesheet" a href="{%static 'css/style.css'%}">
+<div class="success-wrapper">
+    <div class="success-card">
+        <div class="check-container">
+            <div class="check-circle"></div>
+            <div class="check-mark"></div>
+        </div>
+
+        <h1>Order Placed Successfully!</h1>
+        <p>Thank you for shopping with Mech Part Online. Your mechanical parts are being prepared for shipment.</p>
+        
+        <div class="order-details">
+            <p><strong>Order ID:</strong> #MP-99281</p>
+            <p><strong>Estimated Delivery:</strong> 3-5 Business Days</p>
+        </div>
+
+        <div class="action-buttons">
+            <a href="{% url 'dashboard' %}" class="btn-secondary">Go to Dashboard</a>
+            <a href="{% url 'home' %}" class="btn-primary">Continue Shopping</a>
+        </div>
+    </div>
+</div>

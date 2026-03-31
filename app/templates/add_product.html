@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}Add New Product - Mech Part Online{% endblock %}
+
+{% block content %}
+<div class="add-product-container">
+    <div class="form-card">
+        <h1>Add New Mechanical Part</h1>
+        <p>"Fill in the details for the new product below."</p>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <div class="input-group">
+                <label for="pname">Part Name (parts name)</label>
+                <input type="text" id="pname" name="pname" placeholder="e.g. Engine Piston" required>
+            </div>
+
+            <div class="input-group">
+                <label for="category">Category (category)</label>
+                <select id="category" name="category">
+                    <option value="engine">Engine Parts</option>
+                    <option value="brake">Brake System</option>
+                    <option value="gear">Gear Box</option>
+                    <option value="electrical">Electrical Parts</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="price">Price (price)</label>
+                <input type="number" id="price" name="price" placeholder="Enter Price" required>
+            </div>
+
+            <div class="input-group">
+                <label for="desc">Description (Description)</label>
+                <textarea id="desc" name="desc" rows="4" placeholder="Write about the part..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="image">Upload Image (Upload photo)</label>
+                <input type="file" id="image" name="image" accept="image/*">
+            </div>
+
+            <button type="submit" class="submit-btn">Save Product</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
